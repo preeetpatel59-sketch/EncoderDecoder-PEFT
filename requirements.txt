@@ -1,0 +1,9 @@
+torch
+numpy
+tokenizers
+transformers
+huggingface-hub
+bert-score
+scikit-learn
+requests
+ijson

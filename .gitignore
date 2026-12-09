@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+.DS_Store
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.zip
+out/
+data/
+checkpoints/
+p6_teacher_pairs.json
